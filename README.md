@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Farmer Procurement System
 
 A Flask application for farmer slot booking, mandi prices, live procurement queues, staff operations, payments, QR check-in, notifications, and multilingual farmer access.
@@ -296,3 +297,6 @@ Use `Ctrl+F5`. Confirm `/static/css/style.css` and `/static/js/main.js` return H
 - Replace demo OTP with Twilio Verify or another real SMS provider.
 - Use Redis for Flask-Limiter in multi-instance deployments.
 - Use a production WSGI server instead of Flask's development server.
+=======
+# Kisan_Flow
+>>>>>>> 05a262e47d5211cbe17efed127ab941c3755da02
