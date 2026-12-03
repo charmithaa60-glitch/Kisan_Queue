@@ -1,4 +1,5 @@
-<<<<<<< HEAD
+#Kisan_Queue
+
 # Farmer Procurement System
 
 A Flask application for farmer slot booking, mandi prices, live procurement queues, staff operations, payments, QR check-in, notifications, and multilingual farmer access.
